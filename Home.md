@@ -65,6 +65,7 @@ Each and every repair must be confirmed before attempted. The following issues m
 4. Incorrect file extensions.
 
 #### Example console session
+
 ---
 ```
 N:\Vid>mediags /R /g:detail /h:filemd5 .
