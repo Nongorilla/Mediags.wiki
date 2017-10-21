@@ -6,7 +6,7 @@ Below are screen captures of the GUI version of UberFLAC. First, no signature is
 
 The default console tab report is identical to `uberflac.exe`:
 
-[[images/RCity-330-01.png]]
+[[images/RCity-370-01.png]]
 
 The EAC log tab shows that every flac passed all diagnostics. Here, a track has been clicked to preview the tags:
 
