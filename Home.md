@@ -66,7 +66,7 @@ Each and every repair must be confirmed before attempted. The following issues m
 
 #### Example console session
 
-**```
+```
 N:\Vid>mediags /R /g:detail /h:filemd5 .
 
 N:\Vid\
@@ -86,10 +86,10 @@ Diagnostics:
 
 Rename to extension of .avi? y
 Repair successful!
-```**
+```
 
 Mediags can be used as an EAC log checker that performs a subset of the comprehensive checks performed by UberFLAC.
-Validation of the EAC log hash may included as seen here:
+To include validation of the EAC log hash, specify `/h:webcheck` as seen here:
 
 ```
 T:\FLAC>mediags /g:verbose /h:webcheck /f:*.log .
