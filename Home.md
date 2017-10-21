@@ -30,7 +30,7 @@ Zero errors and zero warnings are good.
 
 For first time use, the following line is recommended:
 
-`**mediags /g:quiet .**`
+**`mediags /g:quiet .`**
 
 The `/g:quiet` switch will produce a less detailed report with only the most serious issues being reported.
 Later reports may be produced with greater granularity. See usage below.
@@ -52,11 +52,11 @@ Where <fileOrDirectory> is a file or directory name without wildcards.
 
 If a directory name contains <exclusion>, it will not be traversed.
 
-Use /p:0 to suppress the progress counter.
+Use `/p:0` to suppress the progress counter.
 
-Use /k to wait for a keypress before exiting.
+Use `/k` to wait for a keypress before exiting.
 
-Use /R to prompt for confirmation to repair fixable issues with the file.
+Use `/R` to prompt for confirmation to repair fixable issues with the file.
 Each and every repair must be confirmed before attempted. The following issues may be repaired:
 
 1. Phantom MP3 ID3v1 tag.
@@ -66,7 +66,7 @@ Each and every repair must be confirmed before attempted. The following issues m
 
 #### Example console session
 
-```
+**```
 N:\Vid>mediags /R /g:detail /h:filemd5 .
 
 N:\Vid\
@@ -86,7 +86,7 @@ Diagnostics:
 
 Rename to extension of .avi? y
 Repair successful!
-```
+```**
 
 Mediags can be used as an EAC log checker that performs a subset of the comprehensive checks performed by UberFLAC.
 Validation of the EAC log hash may included as seen here:
@@ -202,8 +202,9 @@ Peter Gabriel - 1982 - Security.FLAC.CHECKED.md5
  0 files with warnings or errors
  ```
 
- UberFLAC is also available with a Windows graphical front end.
- The GUI front end works on only one directory at a time.
+UberFLAC is also available with a Windows graphical user interface.
+The GUI version works on only one directory at a time.
+For more information on the GUI version of UberFLAC, see [UberFLAC over WPF](../wiki/uberflac-over-wpf).
 
 ## UberLAME
 
