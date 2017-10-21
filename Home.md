@@ -1,11 +1,11 @@
-# Mediags
+# Mediags Software Suite
 
 Mediags is a suite of programs that perform media file diagnostics.
 The suite consists of three products:
 
-* [Mediags](#Mediags) (Yeah, same name as the suite.)
-* [UberFLAC](#UberFLAC) (Oops, forgot the umlaut!)
-* [UberLAME](#UberLAME) (Oxymoron?)
+* [Mediags](#mediags) (Yeah, same name as the suite.)
+* [UberFLAC](#uberflac) (Oops, forgot the umlaut!)
+* [UberLAME](#uberlame) (Oxymoron?)
 
 What these products have in common is their deep knowledge of file formats, with a focus on media files.
 All this knowledge is stored in a single library that is common to all executables.
@@ -144,7 +144,7 @@ Where <directory> is a relative or absolute directory name without wildcards.
 Use /sig:<signature> to sign the .log file and create a .md5 file.
 If no /sig is specified, no changes will be made to the file system.
 
-use /autoname to rename files based on tag values. See [Naming Strategies](../wiki/Naming-Strategies) for details.
+use /autoname to rename files based on tag values. See [Naming Strategies](../wiki/UberFLAC-Naming-Strategies) for details.
 
 Use /g:verbose to get more feedback.
 
