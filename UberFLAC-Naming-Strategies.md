@@ -1,5 +1,3 @@
-## UberFLAC Naming Strategies
-
 UberFLAC's `/autoname:<Strategy>` switch provides the ability to rename all files in a rip based on tag values.
 If no naming strategy is given then `/autoname:ArtistTitle` is assumed.
 This switch is only valid when the `/sig` switch is also provided.
@@ -8,14 +6,14 @@ Signing a rip requires that all file names contain only characters that are cont
 This is a requirement of digest (`.md5`) and playlist (`.m3u`) files.
 UberFLAC will ensure that files are 1252 "clean" when renaming by substituting characters where appropriate.
 
-#### `/autoname:Manual`
+### `/autoname:Manual`
 
 Files and directories are never renamed by UberFLAC.
 Files may be renamed by the user and those renames will be detected.
 In addition to manual track renames, the 3 album files may be renamed if all are renamed consistently.
 Failure will result from any names that are not Windows-1252 clean.
 
-#### `/autoname:ArtistTitle`
+### `/autoname:ArtistTitle`
 
 For tracks, layout is always:
 
@@ -29,7 +27,7 @@ unless the rip has no album artist in which case the album file layout is:
 
 `(Various) - <date> - <album>`
 
-#### `/autoname:ShortTitle`
+### `/autoname:ShortTitle`
 
 For tracks where the artist is identical to the album artist, the track layout is:
 
@@ -47,7 +45,7 @@ For discs without an album artist, the album file layout is:
 
 `- <album> - <date>`
 
-#### `/autoname:UnloadedAlbum`
+### `/autoname:UnloadedAlbum`
 
 Tracks and album files are renamed like ShortTitle with additional tags used to form album file names.
-For details, see [Unloaded](UnloadedAlbum Naming Strategy).
+For details, see [UnloadedAlbum Naming Strategy](../UnloadedAlbum-Naming-Strategy).
