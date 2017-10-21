@@ -48,4 +48,4 @@ For discs without an album artist, the album file layout is:
 ### `/autoname:UnloadedAlbum`
 
 Tracks and album files are renamed like ShortTitle with additional tags used to form album file names.
-For details, see [UnloadedAlbum Naming Strategy](../UnloadedAlbum-Naming-Strategy).
+For details, see [UnloadedAlbum Naming Strategy](../wiki/UnloadedAlbum-Naming-Strategy).
