@@ -153,28 +153,28 @@ For a guide to installing EAC along with tagging requirements, see the [UberFLAC
 
 Where <directory> is a relative or absolute directory name without wildcards.
 
-Use /sig:<signature> to sign the .log file and create a .md5 file.
+Use `/sig:<signature>` to sign the .log file and create a .md5 file.
 If no /sig is specified, no changes will be made to the file system.
 
-use /autoname to rename files based on tag values. See [Naming Strategies](../wiki/UberFLAC-Naming-Strategies) for details.
+use `/autoname` to rename files based on tag values. See [Naming Strategies](../wiki/UberFLAC-Naming-Strategies) for details.
 
-Use /g:verbose to get more feedback.
+Use `/g:verbose` to get more feedback.
 
-Use /md5 to also perform internal MD5 verifications of FLACs. For the paranoid.
+Use `/md5` to also perform internal MD5 verifications of FLACs. For the paranoid.
 
-Use /out:results.txt to mirror console output to results.txt.
+Use `/out:results.txt` to mirror console output to results.txt.
 
-Use /p:0 to suppress the progress counter.
+Use `/p:0` to suppress the progress counter.
 
-Use /rg to add ReplayGain on first signing.
+Use `/rg` to add ReplayGain on first signing.
 
-Use /k to wait for a keypress before exiting.
+Use `/k` to wait for a keypress before exiting.
 
-Use /prove to escalate the severity of rip integrity issues.
+Use `/prove` to escalate the severity of rip integrity issues.
 
-Use /prove:web to escalate rip issues and verify EAC log hash. Requires web connection.
+Use `/prove:web` to escalate rip issues and verify EAC log hash. Requires web connection.
 
-Use /ubertags to escalate substandard tagging issues.
+Use `/ubertags` to escalate substandard tagging issues.
 
 #### Example session
 
@@ -229,7 +229,7 @@ For more information on the GUI version of UberFLAC, see [UberFLAC over WPF](../
 UberLAME is an MP3 rip validator which leverages the existing Mediags/UberFLAC codebase.
 Like UberFLAC, UberLAME has no installer - it is a standalone portable application typically invoked from the command line.
 To use the program, copy the file uberlame.exe to any directory in the PATH environment variable and then invoke from the command line.
-To see usage details, invoke with the /help switch.
+To see usage details, invoke with the `/help` switch.
 
 Let's enforce a sample rip contained within the current directory for the first time.
 Here is the rip contents before enforcement:
@@ -273,7 +273,7 @@ The Star Spangled Banner.V2.LAME.CHECKED.sha1x
 
 ---
 
-All subdirectories of the current directory were validated that contained a file with an extension of either .log or .mp3.
+All subdirectories of the current directory were validated that contained a file with an extension of either `.log` or `.mp3`.
 In this simple example there was only one subdirectory to validate.
 Now let's look at the directory contents after validation:
 
@@ -290,14 +290,14 @@ The Star Spangled Banner.V2.log
 
 ---
 
-The only change is UberLAME has created a file with the extension of .sha1x.
-The new .sha1x file stores a hash of the EAC log file along with hashes of the audio portions of the MP3s. Subsequent validations require that these hashes are unchanged for success.
+The only change is UberLAME has created a file with the extension of `.sha1x`.
+The new `.sha1x` file stores a hash of the EAC log file along with hashes of the audio portions of the MP3s. Subsequent validations require that these hashes are unchanged for success.
 This file cannot be directly modified without invalidating it.
 
 The log and MP3 files may be renamed if the rip is reenforced afterwards.
 Metadata such as tags may be altered and does not require revalidation.
-In this next example, track 2 was renamed and a .m3u playlist added.
-This example also includes the /g:verbose switch to provide additional detail:
+In this next example, track 2 was renamed and a `.m3u` playlist added.
+This example also includes the `/g:verbose` switch to provide additional detail:
 
 ---
 
@@ -336,7 +336,7 @@ The Star Spangled Banner.V2.LAME.CHECKED.sha1x
 
 ---
 
-This example showed the additional detail provided with the /g:verbose switch including the listing of track names and EAC rip details.
-The output also showed that the .sha1x file was updated with the new file name and that the contents of the new playlist was validated.
+This example showed the additional detail provided with the `/g:verbose` switch including the listing of track names and EAC rip details.
+The output also showed that the `.sha1x` file was updated with the new file name and that the contents of the new playlist was validated.
 If the /sig switch had not been provided, the file renaming would have otherwise caused this validation to fail.
 
