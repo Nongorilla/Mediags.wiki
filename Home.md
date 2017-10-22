@@ -88,7 +88,7 @@ Diagnostics:
 
 Rename to extension of .avi? y
 Repair successful!
-```
+``` 
 ---
 Mediags can be used as an EAC log checker that performs a subset of the comprehensive checks performed by UberFLAC.
 To include validation of the EAC log hash, specify `/h:webcheck` as seen here:
