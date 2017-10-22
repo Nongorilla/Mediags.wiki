@@ -64,7 +64,7 @@ Each and every repair must be confirmed before attempted. The following issues m
 3. End-of-file watermarks on AVI, MP4 and MKV files. This is bogus data that can be removed without harm.
 4. Incorrect file extensions.
 
-#### Example console session
+#### Example session
 
 In this session, `/R` is specified to repair files:
 
@@ -90,13 +90,15 @@ Diagnostics:
 
 Rename to extension of .avi? y
 Repair successful!
-``` 
+```
+
 ---
 
 Mediags can be used as an EAC log checker that performs a subset of the comprehensive checks performed by UberFLAC.
 To include validation of the EAC log hash, specify `/h:webcheck` as seen here:
 
 ---
+
 ```
 T:\FLAC>mediags /g:verbose /h:webcheck /f:*.log .
 T:\FLAC\Ministry - 1995 - Filth Pig\
@@ -122,7 +124,9 @@ Radiation City - 2012 - Cool Nightmare.FLAC.CHECKED.log
 1 file with warnings
 0 files with errors
 ```
+
 ---
+
 ## UberFLAC
 
 #### Description
@@ -172,8 +176,10 @@ Use /prove:web to escalate rip issues and verify EAC log hash. Requires web conn
 
 Use /ubertags to escalate substandard tagging issues.
 
-#### Example console session
+#### Example session
+
 ---
+
 ```
 N:\Rips> uberflac /strict /g:verbose /sig:CHECKED .
 
@@ -209,7 +215,9 @@ Peter Gabriel - 1982 - Security.FLAC.CHECKED.md5
  2 md5 files (2 created)
  0 files with warnings or errors
 ```
+
 ---
+
 UberFLAC is also available with a Windows graphical user interface.
 The GUI version works on only one directory at a time.
 For more information on the GUI version of UberFLAC, see [UberFLAC over WPF](../wiki/uberflac-over-wpf).
@@ -225,7 +233,9 @@ To see usage details, invoke with the /help switch.
 
 Let's enforce a sample rip contained within the current directory for the first time.
 Here is the rip contents before enforcement:
+
 ---
+
 ```
 D:\V2>dir /B "Whitney Houston - The Star Spangled Banner"
 01 - The Star Spangled Banner.mp3
@@ -233,11 +243,15 @@ D:\V2>dir /B "Whitney Houston - The Star Spangled Banner"
 folder.jpg
 The Star Spangled Banner.V2.log
 ```
+
 ---
+
 Now let's validate this rip.
 The first parameter specifies a user ID.
 The second parameter gives the parent directory - here the current directory:
+
 ---
+
 ```
 D:\V2>uberlame /sig:CHECKED .
 
@@ -256,11 +270,15 @@ The Star Spangled Banner.V2.LAME.CHECKED.sha1x
 1 sha1x file (1 created)
 0 files with warnings or errors
 ```
+
 ---
+
 All subdirectories of the current directory were validated that contained a file with an extension of either .log or .mp3.
 In this simple example there was only one subdirectory to validate.
 Now let's look at the directory contents after validation:
+
 ---
+
 ```
 D:\V2>dir /B "Whitney Houston - The Star Spangled Banner"
 01 - The Star Spangled Banner.mp3
@@ -269,7 +287,9 @@ folder.jpg
 The Star Spangled Banner.V2.LAME.CHECKED.sha1x
 The Star Spangled Banner.V2.log
 ```
+
 ---
+
 The only change is UberLAME has created a file with the extension of .sha1x.
 The new .sha1x file stores a hash of the EAC log file along with hashes of the audio portions of the MP3s. Subsequent validations require that these hashes are unchanged for success.
 This file cannot be directly modified without invalidating it.
@@ -278,7 +298,9 @@ The log and MP3 files may be renamed if the rip is reenforced afterwards.
 Metadata such as tags may be altered and does not require revalidation.
 In this next example, track 2 was renamed and a .m3u playlist added.
 This example also includes the /g:verbose switch to provide additional detail:
+
 ---
+
 ```
 D:\V2>uberlame /sig:CHECKED /g:verbose .
 UberLAME v3.6.0
@@ -311,7 +333,9 @@ The Star Spangled Banner.V2.LAME.CHECKED.sha1x
 1 sha1x file
 0 files with warnings or errors
 ```
+
 ---
+
 This example showed the additional detail provided with the /g:verbose switch including the listing of track names and EAC rip details.
 The output also showed that the .sha1x file was updated with the new file name and that the contents of the new playlist was validated.
 If the /sig switch had not been provided, the file renaming would have otherwise caused this validation to fail.
