@@ -9,7 +9,7 @@ https://www.exactaudiocopy.de/en/index.php/resources/download/
 
 ### FLAC encoder
 
-http://downloads.xiph.org/releases/flac/
+https://downloads.xiph.org/releases/flac/
 
 * Used by EAC for transcoding your `.wav` files to `.flac` files.
 * Extract `flac.exe` for either a 32- or 64-bit version and copy to a directory in your `PATH`.
