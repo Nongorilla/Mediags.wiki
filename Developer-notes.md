@@ -1,8 +1,12 @@
 ### Tooling
 
-This project may be compiled using the free (and excellent) Visual Studio 2017 Community Edition or greater. There are no external dependencies. Get it here:
+This project may be compiled using the free (and excellent) Visual Studio 2017 Community Edition or greater. Get it here:
 
 https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx
+
+Building the installer project requires installing a Microsoft extension:
+
+https://marketplace.visualstudio.com/items?itemName=VisualStudioProductTeam.MicrosoftVisualStudio2017InstallerProjects
 
 ### Repository layout
 
@@ -13,10 +17,11 @@ https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx
 * `ConFlac` - The console front-end branded as UberFLAC.
 * `ConLame` - The console front-end branded as UberLAME.
 * `WpfFlac` - GUI front-end of UberFLAC.
+* `Install` - Builds a '.msi` installer.
 * `Test400` - A woefully short set of unit tests. Code coverage is abysmal.
 
 All applications are purely portable.
-Installation is just a file copy of the build output of the branded products.
+Installation is either a file copy of the build output of the branded products or running a `.msi` installer.
 
 ### Architecture
 
