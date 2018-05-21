@@ -39,7 +39,7 @@ The default for the next dialog is **unchecked** because this feature requires a
 [[images/Install-05.png]]
 
 The default for the next dialog is **ShortTitle**.
-This stragegy will include artist name only when the artist differs from the album artist.
+This strategy will include artist name only when the artist differs from the album artist.
 
 [[images/Install-06.png]]
 
@@ -60,20 +60,12 @@ We're done!
 
 [[images/Install-11.png]]
 
-Checking **UberLAME->Sign** and **UberFLAC->Sign** adds two options to Explorer's context menu:
-
-[[images/Explorer-01.png]]
-
-Choosing **UberLAME->Sign** runs this command prompt:
-
-[[images/RCity-LAME-01.png]]
-
 ## Executing
 
 ### Using Explorer's right-click menu
 
 The `.msi` installer configures up to four additions to Explorer's right click menu.
-The above installion walk-thru only chose two:
+The above installion walk-thru chose only two:
 
 [[images/Explorer-01.png]]
 
@@ -83,14 +75,14 @@ Choosing **UberLAME->Sign** runs this command prompt:
 
 ### Using the command line
 
-Running directly from a console window provides the greatest flexibility but require the most typing.
+Running directly from a console window provides the greatest flexibility but requires the most typing.
 See the Home wiki for the available options.
 
 ### Using desktop shortcuts
 
 Desktop shortcuts provide a good balance of flexibility and productivity.
 
-1. In Explorer, right click on any of the provided executables and from the **Send to** menu select **Desktop (create shortcut)**.
-2. Edit the shortcut properties append parameters to the **Target** field.
+1. In Explorer, right click on any of the provided executables then from the **Send to** menu select **Desktop (create shortcut)**.
+2. Edit the shortcut properties to append parameters to the **Target** field.
 Be sure to include `/k` to wait for the escape key or the console window will vanish.
 3. Invoke by dragging either files or directories from Explorer and dropping on the created shortcut.
