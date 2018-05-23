@@ -86,3 +86,7 @@ Desktop shortcuts provide a good balance of flexibility and productivity.
 2. Edit the shortcut properties to append parameters to the **Target** field.
 Be sure to include `/k` to wait for the escape key or the console window will vanish.
 3. Invoke by dragging either files or directories from Explorer and dropping on the created shortcut.
+
+Next is a shortcut that does a check of a FLAC rip with the `/ubertags` and `/fussy` switches.
+
+[[images/Shortcut-01.png]]
