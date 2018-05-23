@@ -87,6 +87,6 @@ Desktop shortcuts provide a good balance of flexibility and productivity.
 Be sure to include `/k` to wait for the escape key or the console window will vanish.
 3. Invoke by dragging either files or directories from Explorer and dropping on the created shortcut.
 
-Next is an example shortcut that checks FLAC rips with the '/prove and `/ubertags` switches.
+Next is an example shortcut that checks FLAC rips with the `/prove` and `/ubertags` switches.
 
 [[images/Shortcut-01.png]]
