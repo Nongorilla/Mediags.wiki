@@ -34,7 +34,8 @@ The default for the next dialog is **V2** which indicates actual `lame.exe` para
 
 [[images/Install-04.png]]
 
-The default for the next dialog is **unchecked** because this feature requires a web connection.
+The default for the next dialog is **checked**.
+If a rip's history shows a successful verify, no additional verifications will be attempted.
 
 [[images/Install-05.png]]
 
