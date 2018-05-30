@@ -30,7 +30,7 @@ The default for the next dialog is no items checked.
 
 [[images/Install-03.png]]
 
-The default for mirrored output is unchecked for no FLAC support.
+The default for mirrored output is **unchecked**.
 
 [[images/Install-04.png]]
 
