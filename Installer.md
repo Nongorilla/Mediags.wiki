@@ -14,7 +14,7 @@ All programs are self-contained executables and may be installed by either:
 
 ### Installation using the provided `.msi` installer
 
-Running the provided installer will place all programs into the `Program Files (x86)\UberApps` directory by default.
+Running the provided installer will typically place all programs into the `Program Files (x86)\UberApps` directory by default.
 
 Below are all the dialogs of the `UberApps.msi` setup wizard.
 The build tool is a bit primitive so all dialogs are displayed whether they need to be or not.
@@ -34,11 +34,11 @@ The default for mirrored output is **unchecked**.
 
 [[images/Install-04.png]]
 
-The below **Signature** is required for signing both MP3 LAME rips and FLAC rips.
+The below **Signature** is required for enforcing rip correctness for MP3 LAME rips and FLAC rips.
 
 [[images/Install-05.png]]
 
-The default for the next dialog is **V2** which indicates actual `lame.exe` parameters of `-V 2`.
+The default for the next dialog is **V2** which indicates actual `lame.exe` arguments of `-V 2`.
 
 [[images/Install-06.png]]
 
@@ -58,6 +58,8 @@ After the next dialog, a UAC screen may appear.
 
 [[images/Install-10.png]]
 
+A quick churn...
+
 [[images/Install-11.png]]
 
 We're done!
@@ -68,19 +70,19 @@ We're done!
 
 ### Using Explorer's right-click menu
 
-The `.msi` installer configures up to four additions to Explorer's right click menu.
-The above installion walk-thru chose only two:
+The `.msi` installer configures up to six additions to Explorer's right-click menu.
+The above walk-thru added only two:
 
 [[images/Explorer-01.png]]
 
-Choosing **UberLAME->Sign** runs this command prompt:
+Choosing **UberLAME->Sign (EAC 1.x)** runs this command prompt:
 
 [[images/RCity-LAME-01.png]]
 
 ### Using the command line
 
 Running directly from a console window provides the greatest flexibility but requires the most typing.
-See the Home wiki for the available options.
+See the [Home](../Home) wiki for available options and examples.
 
 ### Using desktop shortcuts
 
