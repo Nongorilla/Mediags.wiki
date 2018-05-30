@@ -21,45 +21,48 @@ The build tool is a bit primitive so all dialogs are displayed whether they need
 
 [[images/Install-01.png]]
 
-The default for the next dialog is only **UberLAME->Sign** checked.
+The default for the next dialog is only **UberLAME->Sign (EAC 1.x)** checked.
 All programs in the suite will be installed regardless of which are checked.
 
 [[images/Install-02.png]]
 
-The below **Signature** is required for signing.
+The default for the next dialog is no items checked.
 
 [[images/Install-03.png]]
 
-The default for the next dialog is **V2** which indicates actual `lame.exe` parameters of `-V 2`.
+The default for mirrored output is unchecked for no FLAC support.
 
 [[images/Install-04.png]]
 
-The default for the next dialog is **checked**.
-If a rip's history shows a successful verify, no additional verifications will be attempted.
+The below **Signature** is required for signing both MP3 LAME rips and FLAC rips.
 
 [[images/Install-05.png]]
+
+The default for the next dialog is **V2** which indicates actual `lame.exe` parameters of `-V 2`.
+
+[[images/Install-06.png]]
 
 The default for the next dialog is **ShortTitle**.
 This strategy will include artist name only when the artist differs from the album artist.
 
-[[images/Install-06.png]]
+[[images/Install-07.png]]
 
 The default for the next dialog is **Verbose**.
 **Advisory** omits track names unless they have issues.
 
-[[images/Install-07.png]]
-
 [[images/Install-08.png]]
-
-After the next dialog, a UAC screen may appear.
 
 [[images/Install-09.png]]
 
+After the next dialog, a UAC screen may appear.
+
 [[images/Install-10.png]]
+
+[[images/Install-11.png]]
 
 We're done!
 
-[[images/Install-11.png]]
+[[images/Install-12.png]]
 
 ## Executing
 
