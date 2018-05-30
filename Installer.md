@@ -82,7 +82,7 @@ Choosing **UberLAME->Sign (EAC 1.x)** runs this command prompt:
 ### Using the command line
 
 Running directly from a console window provides the greatest flexibility but requires the most typing.
-See the [Home](../Home) wiki for available options and examples.
+See the [Home](../wiki/Home) wiki for available options and examples.
 
 ### Using desktop shortcuts
 
