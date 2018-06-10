@@ -38,10 +38,6 @@ The below **Signature** is required for enforcing rip correctness for MP3 LAME r
 
 [[images/Install-05.png]]
 
-The default for the next dialog is **V2** which indicates actual `lame.exe` arguments of `-V 2`.
-
-[[images/Install-06.png]]
-
 The default for the next dialog is **ShortTitle**.
 This strategy will include artist name only when the artist differs from the album artist.
 
