@@ -48,19 +48,17 @@ Later reports may be produced with greater granularity. See usage below.
 Where `<granularity>` is one of
 `Detail, Long, Verbose, Advisory, Terse, Quiet, Summary`
 
-Where `<hashes>` is list from
-`None, Intrinsic, FileMD5, FileSHA1, FileSHA256, MetaSHA1, MediaSHA1, PcmCRC32, PcmMD5, WebCheck`
+Where `<hashes>` is list from `None, Intrinsic, FileMD5, FileSHA1, FileSHA256, MetaSHA1, MediaSHA1, PcmCRC32, PcmMD5, WebCheck`
 
 Where `<validations>` is list from `None, Exists, MD5, SHA1, SHA256`
 
-Where `<escalators>` is list from
-`HasId3v1, HasId3v24, HasApe, Substandard, Overstandard, ProveErr, ProveWarn, Fussy`
+Where `<escalators>` is list from `HasId3v1, HasId3v24, HasApe, Substandard, Overstandard, ProveErr, ProveWarn, Fussy`
 
 Where `<fileOrDirectory>` is a file or directory name without wildcards.
 
 If a directory name contains `<exclusion>`, it will not be traversed.
 
-Example switches:
+#### Example switches:
 
 Use `/f:*.log` to diagnose only files with the `.log` extension.
 
@@ -176,7 +174,7 @@ Where `<granularity>` is one of `Detail, Long, Verbose, Advisory, Terse, Quiet`
 
 Where `<directory>` is a relative or absolute directory name without wildcards.
 
-Example switches:
+#### Example switches:
 
 Use `/autoname` to rename files based on tag values. See [Naming Strategies](../wiki/UberFLAC-Naming-Strategies) for details.
 
@@ -279,7 +277,7 @@ Where `<granularity>` is one of `Detail, Long, Verbose, Advisory, Terse, Quiet`
 
 Where `<directory>` is a relative or absolute directory name without wildcards.
 
-Example switches:
+#### Example switches:
 
 Use `/fussy` to escalate rip acceptability issues.
 
