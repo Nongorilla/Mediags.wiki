@@ -166,7 +166,7 @@ For a guide to installing EAC along with tagging requirements, see the [UberFLAC
 
 #### Usage
 
-`uberflac [/autoname[:<strategy>]] [/fussy] [/g:<granularity>] [/k] [/md5] [/out:<file>] [/p:<counter>] [/prove[:web]] [/rg] [/sig:<signature>] [/ubertags] <directory>`
+`uberflac [/autoname[:<strategy>]] [/fussy] [/g:<granularity>] [/k] [/md5] [/out:<file>] [/p:<n>] [/prove[:web]] [/rg] [/safety:<n>] [/sig:<signature>] [/ubertags] <directory>`
 
 Where `<strategy>` is one of `Manual, ArtistTitle, ShortTitle, UnloadedAlbum`
 
@@ -195,6 +195,8 @@ Use `/prove` to escalate the severity of rip integrity issues.
 Use `/prove:web` to escalate rip issues and verify EAC log hash. Requires web connection.
 
 Use `/rg` to add ReplayGain on first signing.
+
+Use `/safety:0` to disable prompting after consecutive rip invalidations (default is 3).
 
 Use `/sig:SIG` to sign (rename) the `.log` file and create a `.md5` digest.
 
@@ -271,7 +273,7 @@ To see usage details, invoke with no arguments.
 
 #### Usage
 
-`uberlame [/fussy] [/g:<granularity>] [/k] [/logtag:<text>] [/out:<mirror>] [/p:<counter>] [/sig:<signature>] [/verify[:web]] <directory>`
+`uberlame [/fussy] [/g:<granularity>] [/k] [/logtag] [/out:<mirror>] [/p:<n>] [/safety:<n>] [/sig:<signature>] [/verify[:web]] <directory>`
 
 Where `<granularity>` is one of `Detail, Long, Verbose, Advisory, Terse, Quiet`
 
@@ -290,6 +292,8 @@ Use `/logtag` to insert the encoding profile into the EAC `.log` name.
 Use `/out:results.txt` to mirror output to `results.txt`.
 
 Use `/p:0` to suppress the progress counter.
+
+Use `/safety:0` to disable prompting after consecutive rip invalidations (default is 3).
 
 Use `/sig:SIG` to sign (rename) EAC log file and create `.sha1x` digest.
 
