@@ -5,7 +5,7 @@ When a CD is ripped to FLAC there are two options of producing an MP3 encoding o
 
 This wiki walks thru the second option of transcoding using foobar2000.
 
-#### Installation
+## Installation
 
 If you do not have foobar200 installed, do so now.
 On the features dialog, ensure that **Converter** is checked or transcoding will not be available.
@@ -17,17 +17,17 @@ foobar2000 will ask for its location when you attempt your first transcode.
 
 Now launch foobar2000.
 
-### Transcoding
+## Transcoding
 
 Once foobar2000 is launched, here are the steps to transcode your FLAC files to MP3:
 
-1. Load the tracks to convert onto your playlist.
-2. Select files to be transcoded.
-3. Right click on the selection and select **Convert->...** from the context menu.
+#### 1. Load the tracks to convert onto your playlist.
+#### 2. Select files to be transcoded.
+#### 3. Right click on the selection and select **Convert->...** from the context menu.
 
 [[images/Transcode-01.png]]
 
-4. Configure for MP3 transcoding using by clicking **Output format**.
+#### 4. Configure for MP3 transcoding using by clicking **Output format**.
 
 [[images/Transcode-02.png]]
 
@@ -35,13 +35,13 @@ Select **MP3 (LAME)**. If the setting needs adjusted, click **Edit** to adjust t
 
 [[images/Transcode-03.png]]
 
-5. Move the slider to the appropriate position (typically V2).
+#### 5. Move the slider to the appropriate position (typically V2).
 
 [[images/Transcode-04.png]]
 
 Click **OK** to return to the **Converter Setup** dialog.
 
-6. Configure the destination of the transcodes by clicking **Destination**.
+#### 6. Configure the destination of the transcodes by clicking **Destination**.
 
 [[images/Transcode-05.png]]
 
@@ -51,7 +51,7 @@ Select **Source track folder** to place transcodes in the same directory as the 
 
 Click **Back** to return to the **Converter Setup** dialog.
 
-7. Finally, click **Convert** to begin transcoding.
+#### 7. Finally, click **Convert** to begin transcoding.
 
 [[images/Transcode-07.png]]
 
