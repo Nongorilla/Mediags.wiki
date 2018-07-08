@@ -4,7 +4,7 @@ Exact Audio Copy (EAC) is a free Windows program used for making copies of compa
 This guide walks thru the steps to install and configure the latest version (1.3) on your Windows PC.
 
 Included are requirements to rip to the highest quality.
-Following this guide is necessary to success verification of your rips using UberLAME and UberFLAC.
+Following this guide is necessary for successful verification of your rips using UberLAME and UberFLAC.
 
 This guide does not consider extra EAC features such as disc writing.
 
@@ -156,7 +156,7 @@ Checking this box automatically supplies values for the offset above.
 
 [[images/Eac/EacCompression-02-External-Flac.png]]
 
-These are settings for FLAC encoding. See below for MP3 esettings.
+These are settings for FLAC encoding. See below for MP3 settings.
 
 If the `flac.exe` encoder used is the one installed by EAC, it should be replaced with the latest version.
 
@@ -189,4 +189,4 @@ This dialog (and the previous dialog) only apply to tracks encoded to MP3.
 Keep **use ID3v2.4 tags instead of ID3v2.3 tags** unchecked
 because v2.3 tags are more widely recognized.
 
-Check **write ID3V2 tags using UTF-16** to allow characters outside the Enlish-centric 8859-1 encoding.
+Check **write ID3V2 tags using UTF-16** to allow characters outside the English-centric 8859-1 encoding.
