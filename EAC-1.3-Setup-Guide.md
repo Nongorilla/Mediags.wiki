@@ -70,13 +70,13 @@ If you intend to contribute to freedb, enter a valid feedback email address here
 Otherwise supply a dummy address to prevent later nagging.
 Now click **Next** for the **Filename Configuration** dialog.
 
-[[Eac/EacWizard-14.png]]
+[[images/Eac/EacWizard-14.png]]
 
 All the provided naming schemes suck so a custom scheme should be supplied during configuration.
 If you feel the need to use one of these schemes, choose one that has a directory that includes the album name.
 Now click **Next** for the **Done** dialog.
 
-[[Eac/EacWizard-15.png]]
+[[images/Eac/EacWizard-15.png]]
 
 Select **I am an expert, let me use the full potential of EAC** and click **Finish**.
 
@@ -182,7 +182,7 @@ which will use **High quality**/**Low quality** to switch between V2 and V5.
 
 **Bit rate** is ignored for VBR encodings such as V2.
 
-[[Eac/EacCompression-04-Id3.png]]
+[[images/Eac/EacCompression-04-Id3.png]]
 
 This dialog (and the previous dialog) only apply to tracks encoded to MP3.
 
