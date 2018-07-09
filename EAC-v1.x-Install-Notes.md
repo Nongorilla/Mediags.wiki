@@ -1,3 +1,9 @@
+This page is retired.  See the new guide here:
+
+https://github.com/Nongorilla/Mediags/wiki/EAC-1.3-Setup-Guide
+
+**THE FOLLOWING IS RETIRED CONTENT**
+
 Below are rough installation/configuration notes for the current version of EAC (1.3). Many of these settings are changeable such as file naming convention. Be sure to get the tags right though. See the Compression Options settings at the end. Of course there is an app that will tell you when you get the important ones wrong.
 
 download the latest EAC here:
