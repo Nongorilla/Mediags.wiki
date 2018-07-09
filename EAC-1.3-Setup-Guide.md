@@ -97,19 +97,21 @@ If you are prone to accidentally ejecting discs during ripping,
 check **Lock drive tray during extraction**
 otherwise leave this unchecked as it allows a way to forcibly abort a bad rip.
 
-Error recovery quality is indicated by a red grid of cells during ripping
+**Error recovery quality** is indicated by a red grid of cells during ripping
 with each higher level adding a row.
 Setting this to **High** will allow EAC to make multiple attempts at copying tracks of a disc that initially fail.
 
 [[images/Eac/EacEac-02-General.png]]
 
-**Create log files always in English language** must be checked as UberLAME/UberFLAC only parses this language.
-However, the dropdown language for the interface many be changed as it does not affect the log file.
+You are free to change the **Use language** dropdown to customize the EAC program to your language.
+However if you do, you must also check **Create log files always in English language** to keep the generated log file as English.
 
 [[images/Eac/EacEac-03-Tools.png]]
 
 Checking the first two boxes provides extra information for CUE files generated after ripping.
 Some older drives do not support this feature.
+
+Uncheck **Create '.m3u' playlist on extraction** and let UberFLAC create it later.
 
 [[images/Eac/EacEac-04-Normalize.png]]
 
@@ -117,12 +119,11 @@ Some older drives do not support this feature.
 
 [[images/Eac/EacEac-05-Filename.png]]
 
-Files and directories are typically renamed later in the process.
+Files and directories are often renamed after ripping.
 For now it is important to ensure that rips of different discs are not placed in the same directory.
 This dialog supplies the schemes
-`%albumartist% - %year% - %albumtitle%\%tracknr2% - %title%`
-and
-`%albumtitle% - %year%\%tracknr2% - %artist% - %title%`.
+* `%albumartist% - %year% - %albumtitle%\%tracknr2% - %title%`
+* `%albumtitle% - %year%\%tracknr2% - %artist% - %title%`
 
 [[images/Eac/EacEac-08-Directories.png]]
 
@@ -139,7 +140,7 @@ The steps in this section must be completed for each drive that will be used by 
 
 [[images/Eac/EacDrive-01-Extraction.png]]
 
-Ignore any detected features and use the settings shown.
+For **Extraction Method**, ignore any detected features and use the settings shown.
 
 [[images/Eac/EacDrive-03-Offset.png]]
 
@@ -152,7 +153,7 @@ If AccurateRip is enabled and these boxes are still editable, then your drive is
 Very few drives support this feature.
 
 **Use AccurateRip with this drive** must be checked.
-Checking this box automatically supplies values for the offset above.
+Checking this box should automatically supply values for the offset above.
 
 [[images/Eac/EacCompression-02-External-Flac.png]]
 
@@ -163,24 +164,28 @@ If the `flac.exe` encoder used is the one installed by EAC, it should be replace
 The recommended value for **Additional command-line options** is
 `-8 -T "ARTIST=%artist%" -T "TITLE=%title%" -T "ALBUM=%albumtitle%" -T "DATE=%year%" -T "TRACKNUMBER=%tracknr1%" -T "GENRE=%genre%" -T "COMMENT=%comment%" -T "BAND=%albuminterpret%" -T "ALBUMARTIST=%albuminterpret%" %source% -o %dest%`
 but may be customized with additional tags.
-The '-8' parameter indicates maximum compression.
+The parameter `-8` indicates maximum compression.
 
 **Add ID3 tag** must be unchecked for FLAC rips as tagging FLACs with ID3 is as dumb as it gets.
+
+That's it for FLAC configuration. The remaining dialogs are for MP3 encoding only.
 
 [[images/Eac/EacCompression-02-External-Mp3.png]]
 
 These are settings for encoding to MP3. See above for FLAC settings.
 
 Your path to the `lame.exe` encoder may vary. Use **Browse** to locate it.
-For a download location of the latest lame, see the [Recommended Tools](../wiki/Recommended-Tools) wiki.
+For a download location of the latest LAME, see the [Recommended Tools](../wiki/Recommended-Tools) wiki.
 
-The recommended command line is `-V 2 %source% %dest%` which will ignore the quality toggle.
-An alternate is `%islow%-V 5%islow%%ishigh%-V 2%ishigh% %source% %dest%`
-which will use **High quality**/**Low quality** to switch between V2 and V5.
+For **additional command-line options** this will encode to VBR V2:
+* `-V 2 %source% %dest%`
+
+Or you can use the **High quality** / **Low quality** toggle to switch between V2 and V5 with:
+* `%islow%-V 5%islow%%ishigh%-V 2%ishigh% %source% %dest%`
 
 **Add ID3 tag** must be checked.
 
-**Bit rate** is ignored for VBR encodings such as V2.
+**Bit rate** does not affect the encoding for variable bit rate schemes such as V2.
 
 [[images/Eac/EacCompression-04-Id3.png]]
 
