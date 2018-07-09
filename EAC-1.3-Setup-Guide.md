@@ -33,11 +33,11 @@ Each section covers the configuration dialogs for the given menu item.
 
 ### Installation
 
-* Launch the installer `eac-1.3.exe`. Click thru the dialogs until the **Choose Components** dialog:
+* Launch the installer `eac-1.3.exe`. Click thru the dialogs until the **Choose Components** dialog.
 
 [[images/Eac/EacInstall-05.png]]
 
-*GD3 Metadata Plugin* is short-lived trialware and not worth the bother.
+**GD3 Metadata Plugin** is short-lived trialware and not worth the bother.
 
 Checking **FLAC** will not install the current version of FLAC.
 If you install the FLAC encoder here, please overwrite it with the current version.
@@ -54,7 +54,7 @@ The second dialog configures which drives will be used to rip CDs.
 
 [[images/Eac/EacWizard-02.png]]
 
-Be sure to uncheck any virtual drives here.
+Be sure to uncheck any virtual CD drives here.
 
 Now click thru the feature detection dialogs.
 Specific settings will be forced later during configuration

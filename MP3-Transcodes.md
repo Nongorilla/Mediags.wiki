@@ -22,7 +22,7 @@ Now launch foobar2000.
 Once foobar2000 is launched, here are the steps to transcode your FLAC files to MP3:
 
 #### 1. Load the tracks to convert onto your playlist.
-#### 2. Select files to be transcoded.
+#### 2. Select all tracks to be transcoded.
 #### 3. Right click on the selection and select **Convert->...** from the context menu.
 
 [[images/Transcode-01.png]]
