@@ -28,7 +28,7 @@ A system reboot is required to complete installation.
 
 ## Setup
 
-In the screen captures below, settings hilighted in yellow are required and settings hilighted in green are recommended.
+In the screen captures below, settings hilighted in yellow are [[images/Badge-Required.png]] and settings hilighted in green are [[images/Badge-Recommended.png]].
 Each section covers the configuration dialogs for the given menu item.
 
 ### Installation
