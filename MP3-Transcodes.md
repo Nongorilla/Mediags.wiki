@@ -102,7 +102,7 @@ Here all files ending with `.log` or `.jpg` will be copied to the destination.
 
 The location of the transcoder (e.g. `lame.exe`) can be explicitly set in foobar2000 preferences:
 
-* Tools &rarr; Converter &rarr; Addional command-line encoder paths
+* Tools &rarr; Converter &rarr; Additional command-line encoder paths
 
 The directory specified by this setting takes lower precedence than
 
