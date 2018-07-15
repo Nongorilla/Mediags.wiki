@@ -90,23 +90,23 @@ Select **I am an expert, let me use the full potential of EAC** and click **Fini
 The first time that AccurateRip sees a drive on a system it requires calibration using a key disc.
 When you see the next dialog, you need to load a key disc into the drive being calibrated.
 
-[[EacArConfig-01-NotKey.png]]
+[[images/Eac/EacArConfig-01-NotKey.png]]
 
 Now you have the tedious task of locating a key disc.
 If you do not have many popular American CDs from the early 1990s, it may be difficult.
 Once a valid key disc is loaded into the drive being calibrated, here is the dialog you will see:
 
-[[EacArConfig-01-IsKey.png]]
+[[images/Eac/EacArConfig-01-IsKey.png]]
 
 Oh joy! Now click **Configure**. After the calibration is complete, you will see this dialog:
 
-[[EacArConfig-02.png]]
+[[images/Eac/EacArConfig-02.png]]
 
 This process seems unnecessary since the offset database already has the needed values
 except that AccurateRip will not be enabled until it is complete.
 Specifically, the **Use AccurateRip with this drive** checkbox in the next dialog will be disabled as shown here:
 
-[[EacDrive-03-Offset-NoAr.png]]
+[[images/Eac/EacDrive-03-Offset-NoAr.png]]
 
 If you are unable to check this checkbox, then you have not completed this section.
 
@@ -196,7 +196,9 @@ These are settings for FLAC encoding. See below for MP3 settings.
 If the `flac.exe` encoder used is the one installed by EAC, it should be replaced with the latest version.
 
 The recommended setting for **Additional command-line options** is
+
 * `-8 -T "ALBUM=%albumtitle%" -T "DATE=%year%" -T "TRACKNUMBER=%tracknr1%" -T "ARTIST=%artist%" -T "TITLE=%title%" -T "GENRE=%genre%" -T "COMMENT=%comment%" -T "ALBUMARTIST=%albuminterpret%" -T "COMPOSER=%composer%" %source% -o %dest%`
+
 The parameter `-8` indicates maximum compression.
 The tags supplied with `-T` should be considered just a starting point with more tagging later in the process.
 
