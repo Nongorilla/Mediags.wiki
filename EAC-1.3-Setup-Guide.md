@@ -197,7 +197,7 @@ If the `flac.exe` encoder used is the one installed by EAC, it should be replace
 
 The recommended setting for **Additional command-line options** is
 
-* `-8 -T "ALBUM=%albumtitle%" -T "DATE=%year%" -T "TRACKNUMBER=%tracknr1%" -T "ARTIST=%artist%" -T "TITLE=%title%" -T "GENRE=%genre%" -T "COMMENT=%comment%" -T "ALBUMARTIST=%albuminterpret%" -T "COMPOSER=%composer%" %source% -o %dest%`
+`-8 -T "ALBUM=%albumtitle%" -T "DATE=%year%" -T "TRACKNUMBER=%tracknr1%" -T "ARTIST=%artist%" -T "TITLE=%title%" -T "GENRE=%genre%" -T "COMMENT=%comment%" -T "ALBUMARTIST=%albuminterpret%" -T "COMPOSER=%composer%" %source% -o %dest%`
 
 The parameter `-8` indicates maximum compression.
 The tags supplied with `-T` should be considered just a starting point with more tagging later in the process.
@@ -217,10 +217,12 @@ Your path to the `lame.exe` encoder may vary. Use **Browse** to locate it.
 For a download location of the latest LAME, see the [Recommended Tools](../wiki/Recommended-Tools) wiki.
 
 For **Additional command-line options** this will encode to VBR V2:
-* `-V 2 %source% %dest%`
+
+`-V 2 %source% %dest%`
 
 Or you can use the **High quality** / **Low quality** toggle to switch between V2 and V5 with:
-* `%islow%-V 5%islow%%ishigh%-V 2%ishigh% %source% %dest%`
+
+`%islow%-V 5%islow%%ishigh%-V 2%ishigh% %source% %dest%`
 
 **Bit rate** has no effect for variable bit rate schemes such as V2.
 
