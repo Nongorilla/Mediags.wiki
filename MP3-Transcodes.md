@@ -97,3 +97,14 @@ This dialog may also be used to configure transcoding to copy files when a trans
 [[images/Transcode-11.png]]
 
 Here all files ending with `.log` or `.jpg` will be copied to the destination.
+
+### **Preferences** setting
+
+The location of the transcoder (e.g. `lame.exe`) can be explicitly set in foobar2000 preferences:
+
+* Tools &rarr; Converter &rarr; Addional command-line encoder paths
+
+The directory specified by this setting takes lower precedence than
+
+* The directory containing `foobar.exe`.
+* Directories specified by the `PATH` environment variable.
