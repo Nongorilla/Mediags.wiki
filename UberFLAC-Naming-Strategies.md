@@ -43,7 +43,7 @@ For album files, layout is typically:
 
 For discs without an album artist, the album file layout is:
 
-`- <album> - <date>`
+`<album> - <date>`
 
 ### `/autoname:UnloadedAlbum`
 
